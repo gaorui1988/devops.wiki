@@ -1,0 +1,52 @@
+
+***
+
+***
+
+***
+
+***
+
+***
+
+
+++
+for i in `cat $PWD/list.txt`
+do
+  echo $1
+  echo "\n"
+done
+
+
+
++for i in `cat $PWD/list.txt`
+do
+  echo $1
+  echo "\n"
+done+
+
+
+#AsciiDoc
+ffsafds
+
+
+#Creole
+fdsafdsad
+
+#MediaWiki
+fdsafdsa
+
+#Org-mode
+fdsafdsafdsa
+
+
+
+
+
+
+
+
+
+
+
+
